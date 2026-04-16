@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Ground
+  - Enemy
+  - WakeZone
+  - Bear
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Clouds
+  - Enemy
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 4280265737
+    locked: 0
+  - name: Sky
+    uniqueID: 1748970375
+    locked: 0
+  - name: Clouds
+    uniqueID: 1441707321
+    locked: 0
+  - name: Trees
+    uniqueID: 1879167383
+    locked: 0
+  - name: Ground
+    uniqueID: 545794895
+    locked: 0
+  - name: Ground
+    uniqueID: 740976125
+    locked: 0
+  - name: Start
+    uniqueID: 3770150121
+    locked: 0
+  - name: Player
+    uniqueID: 1267509143
+    locked: 0
+  - name: Cherries
+    uniqueID: 867401813
+    locked: 0
+  - name: Liane
+    uniqueID: 801503707
+    locked: 0
+  - name: UI_World
+    uniqueID: 1032012995
+    locked: 0
+  - name: UI_Buttons
+    uniqueID: 3640511367
+    locked: 0
+  m_RenderingLayers:
+  - Default
